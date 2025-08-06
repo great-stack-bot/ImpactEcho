@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HopeRising - Empowering Change, One Step at a Time</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-navy': '#1a3c5e',
+                        'mustard-yellow': '#f4a261',
+                        'soft-gray': '#f4f4f4',
+                    },
+                    fontFamily: {
+                        'roboto': ['Roboto', 'sans-serif'],
+                        'lora': ['Lora', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-roboto bg-soft-gray">
+    <!-- Fixed Navigation Bar -->
+    <nav class="fixed top-0 w-full bg-dark-navy shadow-lg z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo and Branding -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-white text-2xl font-lora font-bold">HopeRising</h1>
+                        <p class="text-mustard-yellow text-sm font-roboto">Empowering Change, One Step at a Time</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Home</a>
+                        <a href="about.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">About Us</a>
+                        <a href="news.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">News</a>
+                        <a href="causes.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Causes</a>
+                        <a href="donate.html" class="bg-mustard-yellow text-dark-navy px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-colors duration-300">Donate</a>
+                    </div>
+                </div>
+
+                <!-- Contact Info and Social Media -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <div class="text-white text-sm">
+                        <i class="fas fa-envelope mr-2"></i>
+                        <span>info@hoperising.org</span>
+                    </div>
+                    <div class="flex space-x-3 ml-4">
+                        <a href="#" class="text-white hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-white hover:text-mustard-yellow focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-dark-navy">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="text-white hover:text-mustard-yellow block px-3 py-2 transition-colors duration-300">Home</a>
+                <a href="about.html" class="text-white hover:text-mustard-yellow block px-3 py-2 transition-colors duration-300">About Us</a>
+                <a href="news.html" class="text-white hover:text-mustard-yellow block px-3 py-2 transition-colors duration-300">News</a>
+                <a href="causes.html" class="text-white hover:text-mustard-yellow block px-3 py-2 transition-colors duration-300">Causes</a>
+                <a href="donate.html" class="bg-mustard-yellow text-dark-navy block px-3 py-2 rounded font-semibold mx-3 my-2 text-center">Donate</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center bg-gradient-to-r from-dark-navy to-blue-800 pt-20">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://pixabay.com/get/gf44ed4a43572303d2694e00705d2432c8ca9a2fb91ae3d9a85247d85fab082c932fd6b4bf8f1ea0267d18f341d332780fb3983b5b48472b33dd4ee11bd9fefa8_1280.jpg');"></div>
+        <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4 fade-in">
+            <h1 class="text-6xl md:text-8xl font-lora font-bold mb-6 leading-tight">DONATE</h1>
+            <p class="text-xl md:text-2xl font-roboto mb-8 opacity-90">Together we can make a difference</p>
+            <a href="donate.html" class="inline-block bg-mustard-yellow text-dark-navy px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                Donate Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Action Tiles Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-lora font-bold text-dark-navy mb-4">How You Can Help</h2>
+                <p class="text-gray-600 font-roboto text-lg max-w-2xl mx-auto">Join our mission to create positive change in communities around the world</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Give Donation Tile -->
+                <div class="action-tile bg-white rounded-lg shadow-lg p-8 text-center hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-mustard-yellow">
+                    <div class="mb-6">
+                        <i class="fas fa-hand-holding-heart text-5xl text-mustard-yellow"></i>
+                    </div>
+                    <h3 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Give Donation</h3>
+                    <p class="text-gray-600 font-roboto mb-6">Your financial contribution helps us provide essential resources to those in need worldwide.</p>
+                    <a href="donate.html" class="inline-block bg-mustard-yellow text-dark-navy px-6 py-3 rounded-full font-semibold hover:bg-yellow-400 transition-colors duration-300">
+                        Donate Now
+                    </a>
+                </div>
+
+                <!-- Become Volunteer Tile -->
+                <div class="action-tile bg-white rounded-lg shadow-lg p-8 text-center hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-blue-500">
+                    <div class="mb-6">
+                        <i class="fas fa-hands-helping text-5xl text-blue-500"></i>
+                    </div>
+                    <h3 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Become Volunteer</h3>
+                    <p class="text-gray-600 font-roboto mb-6">Join our team of dedicated volunteers and make a direct impact in your community.</p>
+                    <a href="#volunteer" class="inline-block bg-blue-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-blue-600 transition-colors duration-300">
+                        Join Us
+                    </a>
+                </div>
+
+                <!-- Give Scholarship Tile -->
+                <div class="action-tile bg-white rounded-lg shadow-lg p-8 text-center hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-green-500">
+                    <div class="mb-6">
+                        <i class="fas fa-graduation-cap text-5xl text-green-500"></i>
+                    </div>
+                    <h3 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Give Scholarship</h3>
+                    <p class="text-gray-600 font-roboto mb-6">Fund education opportunities and help bright minds reach their full potential.</p>
+                    <a href="#scholarship" class="inline-block bg-green-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-600 transition-colors duration-300">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Causes Section -->
+    <section class="py-20 bg-soft-gray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl font-lora font-bold text-dark-navy mb-4">Popular Causes</h2>
+                <p class="text-gray-600 font-roboto text-lg max-w-2xl mx-auto">Support the causes that matter most to you and help us reach our goals</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Child Education Cause -->
+                <div class="cause-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://pixabay.com/get/gefb3121eee8e6dbd55acc3162562164acf6bc4a7daf7c33a7f51cb5c9dc12067ea114fb28d97ec9195b2b252299a0fa1f705effc099c1e9aa5b0a2dc87369a98_1280.jpg');">
+                        <div class="absolute inset-0 bg-black opacity-20"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Child Education</h3>
+                        <p class="text-gray-600 font-roboto mb-4">Providing quality education and learning materials to children in underserved communities.</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="text-mustard-yellow">$49,112 raised</span>
+                                <span class="text-gray-500">$50,000 goal</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-mustard-yellow h-2 rounded-full" style="width: 98.2%"></div>
+                            </div>
+                        </div>
+                        <a href="donate.html" class="w-full bg-mustard-yellow text-dark-navy py-2 px-4 rounded-full font-semibold hover:bg-yellow-400 transition-colors duration-300 text-center block">
+                            Donate Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Clean Water Cause -->
+                <div class="cause-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://pixabay.com/get/g9e4e112f7df94568c2cdafb150f98ba0ca51894f54bb562f503b8dd7d458bfd0599e221204ef0d9691bce221da814efb1216665750904dcf51c2c576ca4a3260_1280.jpg');">
+                        <div class="absolute inset-0 bg-black opacity-20"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Clean Water</h3>
+                        <p class="text-gray-600 font-roboto mb-4">Building wells and water systems to provide clean, safe drinking water to rural communities.</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="text-blue-500">$32,450 raised</span>
+                                <span class="text-gray-500">$45,000 goal</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-blue-500 h-2 rounded-full" style="width: 72.1%"></div>
+                            </div>
+                        </div>
+                        <a href="donate.html" class="w-full bg-blue-500 text-white py-2 px-4 rounded-full font-semibold hover:bg-blue-600 transition-colors duration-300 text-center block">
+                            Donate Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Health Care Cause -->
+                <div class="cause-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative h-48 bg-cover bg-center" style="background-image: url('https://pixabay.com/get/g29b7d5f771d8d356b1c66b1e2134ad88c301db70956add94c9d1c0e06b5b83871647362f3a353583728e6380bde54ce1bfdfe61ff4c7299500f8772c28a250a8_1280.jpg');">
+                        <div class="absolute inset-0 bg-black opacity-20"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Health Care</h3>
+                        <p class="text-gray-600 font-roboto mb-4">Supporting medical care and health services for families in need around the world.</p>
+                        <div class="mb-4">
+                            <div class="flex justify-between text-sm font-semibold mb-2">
+                                <span class="text-green-500">$28,890 raised</span>
+                                <span class="text-gray-500">$40,000 goal</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-green-500 h-2 rounded-full" style="width: 72.2%"></div>
+                            </div>
+                        </div>
+                        <a href="donate.html" class="w-full bg-green-500 text-white py-2 px-4 rounded-full font-semibold hover:bg-green-600 transition-colors duration-300 text-center block">
+                            Donate Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-dark-navy">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 fade-in">
+            <h2 class="text-4xl font-lora font-bold text-white mb-6">Ready to Make a Difference?</h2>
+            <p class="text-xl text-gray-300 font-roboto mb-8">Join thousands of supporters who are changing lives every day</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="donate.html" class="bg-mustard-yellow text-dark-navy px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-all duration-300 transform hover:scale-105">
+                    Donate Today
+                </a>
+                <a href="#volunteer" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-dark-navy transition-all duration-300">
+                    Become a Volunteer
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-lora font-bold mb-4">HopeRising</h3>
+                    <p class="text-gray-400 font-roboto mb-4">Empowering Change, One Step at a Time</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors duration-300">About Us</a></li>
+                        <li><a href="causes.html" class="text-gray-400 hover:text-white transition-colors duration-300">Our Causes</a></li>
+                        <li><a href="news.html" class="text-gray-400 hover:text-white transition-colors duration-300">News & Updates</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Get Involved</h4>
+                    <ul class="space-y-2">
+                        <li><a href="donate.html" class="text-gray-400 hover:text-white transition-colors duration-300">Donate</a></li>
+                        <li><a href="#volunteer" class="text-gray-400 hover:text-white transition-colors duration-300">Volunteer</a></li>
+                        <li><a href="#fundraise" class="text-gray-400 hover:text-white transition-colors duration-300">Fundraise</a></li>
+                        <li><a href="#partner" class="text-gray-400 hover:text-white transition-colors duration-300">Partner with Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-envelope mr-2"></i> info@hoperising.org</li>
+                        <li><i class="fas fa-phone mr-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Hope Street, City, State 12345</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 HopeRising. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
