@@ -1,315 +1,674 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - HopeRising</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'dark-navy': '#1a3c5e',
-                        'mustard-yellow': '#f4a261',
-                        'soft-gray': '#f4f4f4',
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>About Us - HopeRising</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script>
+            tailwind.config = {
+                theme: {
+                    extend: {
+                        colors: {
+                            "dark-navy": "#1a3c5e",
+                            "mustard-yellow": "#f4a261",
+                            "soft-gray": "#f4f4f4",
+                        },
+                        fontFamily: {
+                            roboto: ["Roboto", "sans-serif"],
+                            lora: ["Lora", "serif"],
+                        },
                     },
-                    fontFamily: {
-                        'roboto': ['Roboto', 'sans-serif'],
-                        'lora': ['Lora', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body class="font-roboto bg-soft-gray">
-    <!-- Navigation (simplified version) -->
-    <nav class="bg-dark-navy shadow-lg">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex items-center">
-                    <a href="index.html" class="flex-shrink-0">
-                        <h1 class="text-white text-2xl font-lora font-bold">HopeRising</h1>
-                        <p class="text-mustard-yellow text-sm font-roboto">Empowering Change, One Step at a Time</p>
-                    </a>
-                </div>
-                <div class="hidden md:block">
-                    <div class="ml-10 flex items-baseline space-x-6">
-                        <a href="index.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Home</a>
-                        <a href="about.html" class="text-mustard-yellow font-medium">About Us</a>
-                        <a href="news.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">News</a>
-                        <a href="causes.html" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Causes</a>
-                        <a href="index.html#programs" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Programs</a>
-                        <a href="index.html#volunteer" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Volunteer</a>
-                        <a href="index.html#contact" class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium">Contact</a>
-                        <a href="donate.html" class="bg-mustard-yellow text-dark-navy px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-colors duration-300">Donate</a>
+                },
+            };
+        </script>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+    </head>
+    <body class="font-roboto bg-soft-gray">
+        <!-- Navigation (simplified version) -->
+        <nav class="bg-dark-navy shadow-lg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-20">
+                    <div class="flex items-center">
+                        <a href="index.html" class="flex-shrink-0">
+                            <h1 class="text-white text-2xl font-lora font-bold">
+                                HopeRising
+                            </h1>
+                            <p class="text-mustard-yellow text-sm font-roboto">
+                                Empowering Change, One Step at a Time
+                            </p>
+                        </a>
+                    </div>
+                    <div class="hidden md:block">
+                        <div class="ml-10 flex items-baseline space-x-6">
+                            <a
+                                href="index.html"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >Home</a
+                            >
+                            <a
+                                href="about.html"
+                                class="text-mustard-yellow font-medium"
+                                >About</a
+                            >
+                            <a
+                                href="news.html"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >News</a
+                            >
+                            <a
+                                href="causes.html"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >Causes</a
+                            >
+                            <a
+                                href="index.html#programs"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >Programs</a
+                            >
+                            <a
+                                href="index.html#volunteer"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >Volunteer</a
+                            >
+                            <a
+                                href="index.html#contact"
+                                class="text-white hover:text-mustard-yellow transition-colors duration-300 font-medium"
+                                >Contact</a
+                            >
+                            <a
+                                href="donate.html"
+                                class="bg-mustard-yellow text-dark-navy px-6 py-2 rounded-full font-semibold hover:bg-yellow-400 transition-colors duration-300"
+                                >Donate</a
+                            >
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </nav>
+        </nav>
 
-    <!-- Hero Section -->
-    <section class="bg-gradient-to-r from-dark-navy to-blue-800 py-20">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h1 class="text-5xl font-lora font-bold text-white mb-6">About HopeRising</h1>
-            <p class="text-xl text-gray-300 font-roboto max-w-3xl mx-auto">Empowering Change, One Step at a Time. Building bridges of hope across communities worldwide since 2018.</p>
-        </div>
-    </section>
-
-    <!-- Main Content -->
-    <div class="min-h-screen py-20 bg-soft-gray">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <!-- Mission, Vision, Values Grid -->
-            <div class="grid lg:grid-cols-3 gap-8 mb-20">
-                <div class="bg-white rounded-lg shadow-lg p-8 text-center">
-                    <div class="w-16 h-16 bg-mustard-yellow rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-bullseye text-2xl text-dark-navy"></i>
-                    </div>
-                    <h2 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Our Mission</h2>
-                    <p class="text-gray-600 font-roboto leading-relaxed">
-                        To create sustainable positive change in underserved communities worldwide through education, healthcare, clean water access, and economic empowerment programs.
-                    </p>
-                </div>
-                
-                <div class="bg-white rounded-lg shadow-lg p-8 text-center">
-                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-eye text-2xl text-white"></i>
-                    </div>
-                    <h2 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Our Vision</h2>
-                    <p class="text-gray-600 font-roboto leading-relaxed">
-                        A world where every person has access to basic necessities, quality education, healthcare, and opportunities to reach their full potential regardless of location or circumstances.
-                    </p>
-                </div>
-                
-                <div class="bg-white rounded-lg shadow-lg p-8 text-center">
-                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                        <i class="fas fa-heart text-2xl text-white"></i>
-                    </div>
-                    <h2 class="text-2xl font-lora font-semibold text-dark-navy mb-4">Our Values</h2>
-                    <p class="text-gray-600 font-roboto leading-relaxed">
-                        Transparency, dignity, sustainability, collaboration, and measurable impact guide every decision we make and every program we implement.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Our Story Section -->
-            <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
-                <div>
-                    <h2 class="text-4xl font-lora font-bold text-dark-navy mb-6">Our Story</h2>
-                    <p class="text-gray-600 font-roboto text-lg leading-relaxed mb-6">
-                        HopeRising was founded in 2018 by a group of humanitarian workers who witnessed firsthand the transformative power of community-driven development. After years of working with various organizations, they realized the need for an approach that truly empowers local communities while connecting global donors to meaningful causes.
-                    </p>
-                    <p class="text-gray-600 font-roboto text-lg leading-relaxed mb-6">
-                        What started as a small initiative to build a single school in rural Kenya has grown into a global movement spanning 45 countries. We've learned that lasting change comes from within communities, and our role is to provide the resources, training, and support needed for people to create their own solutions.
-                    </p>
-                    <div class="grid grid-cols-2 gap-6 mt-8">
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-mustard-yellow mb-2">6+</div>
-                            <div class="text-gray-600">Years of Impact</div>
-                        </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-blue-500 mb-2">45</div>
-                            <div class="text-gray-600">Countries Served</div>
-                        </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-green-500 mb-2">850+</div>
-                            <div class="text-gray-600">Projects Completed</div>
-                        </div>
-                        <div class="text-center">
-                            <div class="text-3xl font-bold text-purple-500 mb-2">120+</div>
-                            <div class="text-gray-600">Local Partners</div>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="bg-gradient-to-br from-mustard-yellow to-yellow-500 rounded-lg p-8 text-dark-navy">
-                        <h3 class="text-2xl font-lora font-bold mb-6">Why We're Different</h3>
-                        <ul class="space-y-4">
-                            <li class="flex items-start">
-                                <div class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1">
-                                    <i class="fas fa-check text-mustard-yellow text-sm"></i>
-                                </div>
-                                <div>
-                                    <strong>Community-Led Approach:</strong> Local communities drive their own development with our support
-                                </div>
-                            </li>
-                            <li class="flex items-start">
-                                <div class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1">
-                                    <i class="fas fa-check text-mustard-yellow text-sm"></i>
-                                </div>
-                                <div>
-                                    <strong>100% Transparency:</strong> Every dollar is tracked and reported with complete transparency
-                                </div>
-                            </li>
-                            <li class="flex items-start">
-                                <div class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1">
-                                    <i class="fas fa-check text-mustard-yellow text-sm"></i>
-                                </div>
-                                <div>
-                                    <strong>Sustainable Impact:</strong> We focus on long-term solutions that create lasting change
-                                </div>
-                            </li>
-                            <li class="flex items-start">
-                                <div class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1">
-                                    <i class="fas fa-check text-mustard-yellow text-sm"></i>
-                                </div>
-                                <div>
-                                    <strong>Direct Connection:</strong> Donors can see exactly where their contributions go and the impact created
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Team Section -->
-            <div class="bg-white rounded-lg shadow-lg p-8 mb-20">
-                <h2 class="text-4xl font-lora font-bold text-dark-navy text-center mb-12">Our Leadership Team</h2>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <div class="text-center">
-                        <div class="w-32 h-32 bg-gradient-to-br from-mustard-yellow to-yellow-500 rounded-full mx-auto mb-4 flex items-center justify-center">
-                            <i class="fas fa-user text-4xl text-dark-navy"></i>
-                        </div>
-                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Sarah Chen</h3>
-                        <p class="text-gray-600 font-medium mb-2">Founder & CEO</p>
-                        <p class="text-gray-500 text-sm">15+ years in international development and humanitarian work</p>
-                    </div>
-                    
-                    <div class="text-center">
-                        <div class="w-32 h-32 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                            <i class="fas fa-user text-4xl text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Dr. Michael Rodriguez</h3>
-                        <p class="text-gray-600 font-medium mb-2">Director of Programs</p>
-                        <p class="text-gray-500 text-sm">Public health expert with focus on community-based interventions</p>
-                    </div>
-                    
-                    <div class="text-center">
-                        <div class="w-32 h-32 bg-gradient-to-br from-green-500 to-green-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                            <i class="fas fa-user text-4xl text-white"></i>
-                        </div>
-                        <h3 class="text-xl font-lora font-semibold text-dark-navy mb-2">Amara Okafor</h3>
-                        <p class="text-gray-600 font-medium mb-2">Head of Partnerships</p>
-                        <p class="text-gray-500 text-sm">Expert in building sustainable partnerships across Africa and Asia</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Call to Action -->
-            <div class="text-center bg-dark-navy rounded-lg p-12">
-                <h2 class="text-4xl font-lora font-bold text-white mb-6">Join Our Mission</h2>
-                <p class="text-xl text-gray-300 font-roboto mb-8 max-w-3xl mx-auto">
-                    Whether you choose to donate, volunteer, or spread awareness, you become part of a global community working toward positive change.
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-r from-dark-navy to-blue-800 py-20">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-5xl font-lora font-bold text-white mb-6">
+                    About HopeRising
+                </h1>
+                <p class="text-xl text-gray-300 font-roboto max-w-3xl mx-auto">
+                    Empowering Change, One Step at a Time. Building bridges of
+                    hope across communities worldwide since 2018.
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                    <a href="donate.html" class="bg-mustard-yellow text-dark-navy px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-colors duration-300">
-                        Make a Donation
-                    </a>
-                    <a href="index.html#volunteer" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-dark-navy transition-all duration-300">
-                        Become a Volunteer
-                    </a>
-                </div>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
-                <div class="lg:col-span-2">
-                    <h3 class="text-2xl font-lora font-bold mb-4">HopeRising</h3>
-                    <p class="text-gray-400 font-roboto mb-6">Empowering Change, One Step at a Time. Join our global community of changemakers dedicated to creating a better world for all.</p>
-                    <div class="flex space-x-4 mb-6">
-                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="#" class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl">
-                            <i class="fab fa-youtube"></i>
-                        </a>
+        <!-- Main Content -->
+        <div class="min-h-screen py-20 bg-soft-gray">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- Mission, Vision, Values Grid -->
+                <div class="grid lg:grid-cols-3 gap-8 mb-20">
+                    <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+                        <div
+                            class="w-16 h-16 bg-mustard-yellow rounded-full flex items-center justify-center mx-auto mb-6"
+                        >
+                            <i
+                                class="fas fa-bullseye text-2xl text-dark-navy"
+                            ></i>
+                        </div>
+                        <h2
+                            class="text-2xl font-lora font-semibold text-dark-navy mb-4"
+                        >
+                            Our Mission
+                        </h2>
+                        <p class="text-gray-600 font-roboto leading-relaxed">
+                            To create sustainable positive change in underserved
+                            communities worldwide through education, healthcare,
+                            clean water access, and economic empowerment
+                            programs.
+                        </p>
                     </div>
-                    <div class="bg-gray-800 p-4 rounded-lg">
-                        <h4 class="font-semibold mb-2">Stay Updated</h4>
-                        <p class="text-sm text-gray-400 mb-3">Subscribe to our newsletter for impact stories and updates</p>
-                        <div class="flex">
-                            <input type="email" placeholder="Enter email" class="flex-1 px-3 py-2 bg-gray-700 text-white rounded-l-lg focus:outline-none focus:ring-2 focus:ring-mustard-yellow">
-                            <button class="bg-mustard-yellow text-dark-navy px-4 py-2 rounded-r-lg hover:bg-yellow-400 transition-colors">Subscribe</button>
+
+                    <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+                        <div
+                            class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6"
+                        >
+                            <i class="fas fa-eye text-2xl text-white"></i>
+                        </div>
+                        <h2
+                            class="text-2xl font-lora font-semibold text-dark-navy mb-4"
+                        >
+                            Our Vision
+                        </h2>
+                        <p class="text-gray-600 font-roboto leading-relaxed">
+                            A world where every person has access to basic
+                            necessities, quality education, healthcare, and
+                            opportunities to reach their full potential
+                            regardless of location or circumstances.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-8 text-center">
+                        <div
+                            class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6"
+                        >
+                            <i class="fas fa-heart text-2xl text-white"></i>
+                        </div>
+                        <h2
+                            class="text-2xl font-lora font-semibold text-dark-navy mb-4"
+                        >
+                            Our Values
+                        </h2>
+                        <p class="text-gray-600 font-roboto leading-relaxed">
+                            Transparency, dignity, sustainability,
+                            collaboration, and measurable impact guide every
+                            decision we make and every program we implement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Our Story Section -->
+                <div class="grid lg:grid-cols-2 gap-12 items-center mb-20">
+                    <div>
+                        <h2
+                            class="text-4xl font-lora font-bold text-dark-navy mb-6"
+                        >
+                            Our Story
+                        </h2>
+                        <p
+                            class="text-gray-600 font-roboto text-lg leading-relaxed mb-6"
+                        >
+                            HopeRising was founded in 2018 by a group of
+                            humanitarian workers who witnessed firsthand the
+                            transformative power of community-driven
+                            development. After years of working with various
+                            organizations, they realized the need for an
+                            approach that truly empowers local communities while
+                            connecting global donors to meaningful causes.
+                        </p>
+                        <p
+                            class="text-gray-600 font-roboto text-lg leading-relaxed mb-6"
+                        >
+                            What started as a small initiative to build a single
+                            school in rural Kenya has grown into a global
+                            movement spanning 45 countries. We've learned that
+                            lasting change comes from within communities, and
+                            our role is to provide the resources, training, and
+                            support needed for people to create their own
+                            solutions.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6 mt-8">
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold text-mustard-yellow mb-2"
+                                >
+                                    6+
+                                </div>
+                                <div class="text-gray-600">Years of Impact</div>
+                            </div>
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold text-blue-500 mb-2"
+                                >
+                                    45
+                                </div>
+                                <div class="text-gray-600">
+                                    Countries Served
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold text-green-500 mb-2"
+                                >
+                                    850+
+                                </div>
+                                <div class="text-gray-600">
+                                    Projects Completed
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <div
+                                    class="text-3xl font-bold text-purple-500 mb-2"
+                                >
+                                    120+
+                                </div>
+                                <div class="text-gray-600">Local Partners</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div
+                            class="bg-gradient-to-br from-mustard-yellow to-yellow-500 rounded-lg p-8 text-dark-navy"
+                        >
+                            <h3 class="text-2xl font-lora font-bold mb-6">
+                                Why We're Different
+                            </h3>
+                            <ul class="space-y-4">
+                                <li class="flex items-start">
+                                    <div
+                                        class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1"
+                                    >
+                                        <i
+                                            class="fas fa-check text-mustard-yellow text-sm"
+                                        ></i>
+                                    </div>
+                                    <div>
+                                        <strong>Community-Led Approach:</strong>
+                                        Local communities drive their own
+                                        development with our support
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <div
+                                        class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1"
+                                    >
+                                        <i
+                                            class="fas fa-check text-mustard-yellow text-sm"
+                                        ></i>
+                                    </div>
+                                    <div>
+                                        <strong>100% Transparency:</strong>
+                                        Every dollar is tracked and reported
+                                        with complete transparency
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <div
+                                        class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1"
+                                    >
+                                        <i
+                                            class="fas fa-check text-mustard-yellow text-sm"
+                                        ></i>
+                                    </div>
+                                    <div>
+                                        <strong>Sustainable Impact:</strong> We
+                                        focus on long-term solutions that create
+                                        lasting change
+                                    </div>
+                                </li>
+                                <li class="flex items-start">
+                                    <div
+                                        class="w-6 h-6 bg-dark-navy rounded-full flex items-center justify-center mr-3 mt-1"
+                                    >
+                                        <i
+                                            class="fas fa-check text-mustard-yellow text-sm"
+                                        ></i>
+                                    </div>
+                                    <div>
+                                        <strong>Direct Connection:</strong>
+                                        Donors can see exactly where their
+                                        contributions go and the impact created
+                                    </div>
+                                </li>
+                            </ul>
                         </div>
                     </div>
                 </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
-                    <ul class="space-y-2">
-                        <li><a href="about.html" class="text-gray-400 hover:text-white transition-colors duration-300">About Us</a></li>
-                        <li><a href="causes.html" class="text-gray-400 hover:text-white transition-colors duration-300">Our Causes</a></li>
-                        <li><a href="news.html" class="text-gray-400 hover:text-white transition-colors duration-300">News & Updates</a></li>
-                        <li><a href="index.html#programs" class="text-gray-400 hover:text-white transition-colors duration-300">Programs</a></li>
-                        <li><a href="index.html#contact" class="text-gray-400 hover:text-white transition-colors duration-300">Contact</a></li>
-                        <li><a href="#impact" class="text-gray-400 hover:text-white transition-colors duration-300">Our Impact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Get Involved</h4>
-                    <ul class="space-y-2">
-                        <li><a href="donate.html" class="text-gray-400 hover:text-white transition-colors duration-300">Donate Now</a></li>
-                        <li><a href="index.html#volunteer" class="text-gray-400 hover:text-white transition-colors duration-300">Volunteer</a></li>
-                        <li><a href="#fundraise" class="text-gray-400 hover:text-white transition-colors duration-300">Fundraise</a></li>
-                        <li><a href="#partner" class="text-gray-400 hover:text-white transition-colors duration-300">Partner with Us</a></li>
-                        <li><a href="#sponsor" class="text-gray-400 hover:text-white transition-colors duration-300">Corporate Sponsorship</a></li>
-                        <li><a href="#events" class="text-gray-400 hover:text-white transition-colors duration-300">Events</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="text-lg font-semibold mb-4">Resources</h4>
-                    <ul class="space-y-2">
-                        <li><a href="#reports" class="text-gray-400 hover:text-white transition-colors duration-300">Annual Reports</a></li>
-                        <li><a href="#financials" class="text-gray-400 hover:text-white transition-colors duration-300">Financials</a></li>
-                        <li><a href="#careers" class="text-gray-400 hover:text-white transition-colors duration-300">Careers</a></li>
-                        <li><a href="#press" class="text-gray-400 hover:text-white transition-colors duration-300">Press Kit</a></li>
-                        <li><a href="#privacy" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a></li>
-                        <li><a href="#terms" class="text-gray-400 hover:text-white transition-colors duration-300">Terms of Service</a></li>
-                    </ul>
-                    <div class="mt-6">
-                        <h5 class="font-semibold mb-2">Contact Info</h5>
-                        <ul class="space-y-1 text-gray-400 text-sm">
-                            <li><i class="fas fa-envelope mr-2"></i> info@hoperising.org</li>
-                            <li><i class="fas fa-phone mr-2"></i> +1 (555) 123-4567</li>
-                            <li><i class="fas fa-map-marker-alt mr-2"></i> 123 Hope Street, NY 10001</li>
-                        </ul>
+
+                <!-- Team Section -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-20">
+                    <h2
+                        class="text-4xl font-lora font-bold text-dark-navy text-center mb-12"
+                    >
+                        Our Leadership Team
+                    </h2>
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div
+                                class="w-32 h-32 bg-gradient-to-br from-mustard-yellow to-yellow-500 rounded-full mx-auto mb-4 flex items-center justify-center"
+                            >
+                                <i
+                                    class="fas fa-user text-4xl text-dark-navy"
+                                ></i>
+                            </div>
+                            <h3
+                                class="text-xl font-lora font-semibold text-dark-navy mb-2"
+                            >
+                                Sarah Chen
+                            </h3>
+                            <p class="text-gray-600 font-medium mb-2">
+                                Founder & CEO
+                            </p>
+                            <p class="text-gray-500 text-sm">
+                                15+ years in international development and
+                                humanitarian work
+                            </p>
+                        </div>
+
+                        <div class="text-center">
+                            <div
+                                class="w-32 h-32 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full mx-auto mb-4 flex items-center justify-center"
+                            >
+                                <i class="fas fa-user text-4xl text-white"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-lora font-semibold text-dark-navy mb-2"
+                            >
+                                Dr. Michael Rodriguez
+                            </h3>
+                            <p class="text-gray-600 font-medium mb-2">
+                                Director of Programs
+                            </p>
+                            <p class="text-gray-500 text-sm">
+                                Public health expert with focus on
+                                community-based interventions
+                            </p>
+                        </div>
+
+                        <div class="text-center">
+                            <div
+                                class="w-32 h-32 bg-gradient-to-br from-green-500 to-green-600 rounded-full mx-auto mb-4 flex items-center justify-center"
+                            >
+                                <i class="fas fa-user text-4xl text-white"></i>
+                            </div>
+                            <h3
+                                class="text-xl font-lora font-semibold text-dark-navy mb-2"
+                            >
+                                Amara Okafor
+                            </h3>
+                            <p class="text-gray-600 font-medium mb-2">
+                                Head of Partnerships
+                            </p>
+                            <p class="text-gray-500 text-sm">
+                                Expert in building sustainable partnerships
+                                across Africa and Asia
+                            </p>
+                        </div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="border-t border-gray-800 mt-12 pt-8">
-                <div class="flex flex-col md:flex-row justify-between items-center">
-                    <div class="text-gray-400 mb-4 md:mb-0">
-                        <p>&copy; 2024 HopeRising. All rights reserved.</p>
-                        <p class="text-sm">Registered 501(c)(3) nonprofit organization. EIN: 12-3456789</p>
-                    </div>
-                    <div class="flex space-x-6 text-sm">
-                        <a href="#privacy" class="text-gray-400 hover:text-white transition-colors duration-300">Privacy Policy</a>
-                        <a href="#terms" class="text-gray-400 hover:text-white transition-colors duration-300">Terms of Service</a>
-                        <a href="#accessibility" class="text-gray-400 hover:text-white transition-colors duration-300">Accessibility</a>
+
+                <!-- Call to Action -->
+                <div class="text-center bg-dark-navy rounded-lg p-12">
+                    <h2 class="text-4xl font-lora font-bold text-white mb-6">
+                        Join Our Mission
+                    </h2>
+                    <p
+                        class="text-xl text-gray-300 font-roboto mb-8 max-w-3xl mx-auto"
+                    >
+                        Whether you choose to donate, volunteer, or spread
+                        awareness, you become part of a global community working
+                        toward positive change.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a
+                            href="donate.html"
+                            class="bg-mustard-yellow text-dark-navy px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-colors duration-300"
+                        >
+                            Make a Donation
+                        </a>
+                        <a
+                            href="index.html#volunteer"
+                            class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-dark-navy transition-all duration-300"
+                        >
+                            Become a Volunteer
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
-    </footer>
-</body>
+
+        <!-- Footer -->
+        <footer class="bg-gray-900 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8">
+                    <div class="lg:col-span-2">
+                        <h3 class="text-2xl font-lora font-bold mb-4">
+                            HopeRising
+                        </h3>
+                        <p class="text-gray-400 font-roboto mb-6">
+                            Empowering Change, One Step at a Time. Join our
+                            global community of changemakers dedicated to
+                            creating a better world for all.
+                        </p>
+                        <div class="flex space-x-4 mb-6">
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl"
+                            >
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl"
+                            >
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl"
+                            >
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl"
+                            >
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="text-gray-400 hover:text-mustard-yellow transition-colors duration-300 text-xl"
+                            >
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg">
+                            <h4 class="font-semibold mb-2">Stay Updated</h4>
+                            <p class="text-sm text-gray-400 mb-3">
+                                Subscribe to our newsletter for impact stories
+                                and updates
+                            </p>
+                            <div class="flex">
+                                <input
+                                    type="email"
+                                    placeholder="Enter email"
+                                    class="flex-1 px-3 py-2 bg-gray-700 text-white rounded-l-lg focus:outline-none focus:ring-2 focus:ring-mustard-yellow"
+                                />
+                                <button
+                                    class="bg-mustard-yellow text-dark-navy px-4 py-2 rounded-r-lg hover:bg-yellow-400 transition-colors"
+                                >
+                                    Subscribe
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="about.html"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >About Us</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="causes.html"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Our Causes</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="news.html"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >News & Updates</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="index.html#programs"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Programs</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="index.html#contact"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Contact</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#impact"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Our Impact</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Get Involved</h4>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="donate.html"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Donate Now</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="index.html#volunteer"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Volunteer</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#fundraise"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Fundraise</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#partner"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Partner with Us</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#sponsor"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Corporate Sponsorship</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#events"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Events</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">Resources</h4>
+                        <ul class="space-y-2">
+                            <li>
+                                <a
+                                    href="#reports"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Annual Reports</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#financials"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Financials</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#careers"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Careers</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#press"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Press Kit</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#privacy"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Privacy Policy</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="#terms"
+                                    class="text-gray-400 hover:text-white transition-colors duration-300"
+                                    >Terms of Service</a
+                                >
+                            </li>
+                        </ul>
+                        <div class="mt-6">
+                            <h5 class="font-semibold mb-2">Contact Info</h5>
+                            <ul class="space-y-1 text-gray-400 text-sm">
+                                <li>
+                                    <i class="fas fa-envelope mr-2"></i>
+                                    info@hoperising.org
+                                </li>
+                                <li>
+                                    <i class="fas fa-phone mr-2"></i> +1 (555)
+                                    123-4567
+                                </li>
+                                <li>
+                                    <i class="fas fa-map-marker-alt mr-2"></i>
+                                    123 Hope Street, NY 10001
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border-t border-gray-800 mt-12 pt-8">
+                    <div
+                        class="flex flex-col md:flex-row justify-between items-center"
+                    >
+                        <div class="text-gray-400 mb-4 md:mb-0">
+                            <p>&copy; 2024 HopeRising. All rights reserved.</p>
+                            <p class="text-sm">
+                                Registered 501(c)(3) nonprofit organization.
+                                EIN: 12-3456789
+                            </p>
+                        </div>
+                        <div class="flex space-x-6 text-sm">
+                            <a
+                                href="#privacy"
+                                class="text-gray-400 hover:text-white transition-colors duration-300"
+                                >Privacy Policy</a
+                            >
+                            <a
+                                href="#terms"
+                                class="text-gray-400 hover:text-white transition-colors duration-300"
+                                >Terms of Service</a
+                            >
+                            <a
+                                href="#accessibility"
+                                class="text-gray-400 hover:text-white transition-colors duration-300"
+                                >Accessibility</a
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
 </html>
