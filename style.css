@@ -49,6 +49,42 @@ html {
     backdrop-filter: blur(10px);
 }
 
+/* Navbar layout fixes */
+#navbar .flex {
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+#navbar .flex > div {
+    flex-shrink: 0;
+}
+
+/* Prevent navbar text from wrapping */
+#navbar h1 {
+    white-space: nowrap;
+}
+
+#navbar p {
+    white-space: nowrap;
+}
+
+/* Responsive navbar adjustments */
+@media (max-width: 1279px) {
+    #navbar .hidden.xl\\:flex {
+        display: none !important;
+    }
+}
+
+@media (max-width: 767px) {
+    #navbar h1 {
+        font-size: 1.5rem;
+    }
+    
+    #navbar p {
+        font-size: 0.75rem;
+    }
+}
+
 /* Button hover animations */
 .btn-hover {
     transition: all 0.3s ease;
