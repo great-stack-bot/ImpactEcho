@@ -1,0 +1,20 @@
+Create a modern Nonprofit/NGO Website on Replit using HTML, CSS, and JavaScript, with a special focus on a content-rich home page featuring a detailed navbar. The design should reflect unique branding and incorporate modern UI patterns based on the provided template:
+
+- **Home Page Header/Navbar**: Include a fixed navigation bar with the website name "HopeRising," a slogan "Empowering Change, One Step at a Time," and a robust menu with options like "Home," "About Us," "News," "Causes," and "Donate" (highlighted with a distinct button). Add social media icons and contact info (e.g., email) for a content-rich experience.
+- **Home Page Hero Section**: Feature a compelling image (e.g., a child’s face) with bold text like "DONATE" and a subheading "Together we can make a difference," paired with a "Donate Now" call-to-action button, optimized for emotional impact.
+- **Home Page Action Tiles**: Display three interactive tiles (e.g., "Give Donation," "Become Volunteer," "Give Scholarship") with icons and brief descriptions, using a card-based layout with hover effects.
+- **Home Page Popular Causes**: Showcase a grid of popular causes (e.g., "Child Education," "Clean Water," "Health Care") with images, raised amounts (e.g., $49,112), and goals (e.g., $50,000), using a responsive design.
+
+Use modern UI patterns such as:
+- Responsive design with a mobile-first approach, prioritizing the home page layout.
+- Smooth animations (e.g., fade-in effects on scroll) to enhance user engagement.
+- Tailwind CSS or a similar framework for rapid, stylish development.
+- A custom color scheme: dark navy (#1a3c5e) for the navbar, mustard yellow (#f4a261) for buttons, soft gray (#f4f4f4) for the background, and white (#ffffff) for text accents.
+- Typography with 'Roboto' (sans-serif) for body text and 'Lora' (serif) for headings, ensuring readability and elegance.
+
+Ensure the home page includes:
+- A functional "Donate Now" button linking to a placeholder page (e.g., "#donate").
+- Interactive elements like hover effects on action tiles and cause cards.
+- Cross-browser compatibility and optimization for performance, with the home page as the primary focus.
+
+Other pages (e.g., about, news) can be basic placeholders, but the home page should be fully developed. Deploy the project on Replit and provide a shareable link.
